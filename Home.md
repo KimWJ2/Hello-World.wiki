@@ -1,7 +1,5 @@
-Welcome to the Hello-World wiki!
+Welcome to the Anthony "Red" Jackson wiki!
 
-
-Anthony "Red" Jackson
 
 Biography
 Anthony Jackson was born in a small house in South Fort Worth behind the Blue Bird Cafe of Como.  He was raised by his grandmother where he began playing pots and pans at 1-years-old.   At Handley Middle School, he began playing the French Horn, around 12-years-old and drums during high school tutored by George Strandberg around 16-years-old.
