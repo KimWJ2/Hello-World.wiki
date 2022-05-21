@@ -2,7 +2,7 @@ Welcome to the Anthony "Red" Jackson wiki!
 
 
 Biography
-Anthony Jackson was born in a small house in South Fort Worth behind the Blue Bird Cafe of Como.  He was raised by his grandmother where he began playing pots and pans at 1-years-old.   At Handley Middle School, he began playing the French Horn, around 12-years-old and drums during high school tutored by George Strandberg around 16-years-old.
+Anthony Jackson was born in a small house in South Fort Worth behind the [Bluebird Blues Club](https://www.lakecomonac.org/our-stories/) of Como.  He was raised by his grandmother where he began playing pots and pans at 1-years-old.   At Handley Middle School, he began playing the French Horn, around 12-years-old and drums during high school tutored by George Strandberg around 16-years-old.
 
 Locally
 After high school, Anthony played drums for the Dallas/Fort Worth Metroplex choirs usually directed by Jewel Kelly.  Ms. Kelly, choir director for O. D. Wyatt High School. Both Ms. Kelly and O. D. Wyatt High School Choir were asked to perform at the downtown Fort Worth Convention Center.  Anthony has "deja vu" moments where he meets and play with James Clay, Thomas Reese, Marion Williams, Dave Elman, Sherry Fontaine, Douglas Miller, Ronald Shannon Jackson, etc.
