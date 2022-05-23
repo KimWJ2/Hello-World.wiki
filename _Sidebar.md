@@ -1,7 +1,7 @@
-**Band Member**
-   Anthony Jackson
-     Drummer
+`#**Band Member**`
+   `## Anthony Jackson`
+     `### Drummer; Songwriter`
 
-**Other Info**
-   Union
-      AFM
+`# **Other Info**`
+   `## Union`
+      `### AFM`
